@@ -1,6 +1,6 @@
 # Custom_All_Version_YOLO_Trainig_Template_Bahasa.ipynb
 
-Proyek deteksi objek menggunakan YOLOv26s untuk pengembangan sistem Smart Traffic Light.
+Proyek deteksi objek menggunakan seluruh versi YOLO untuk pengembangan sistem Smart Traffic Light.
 
 ## Gambaran Umum
 
