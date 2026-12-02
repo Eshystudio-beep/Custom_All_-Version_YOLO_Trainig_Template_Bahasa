@@ -33,4 +33,4 @@ Repository ini disediakan sebagai template yang dapat digunakan kembali. Penggun
 - YOLO / Ultralytics
 - Dataset dengan format anotasi YOLO
 
-## Link Acces:[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eshystudio-beep/Custom_All_-Version_YOLO_Trainig_Template_Bahasa/blob/main/Custom_YoLo_Training(Bahasa).ipynb)
+## Link Akses:[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eshystudio-beep/Custom_All_-Version_YOLO_Trainig_Template_Bahasa/blob/main/Custom_YoLo_Training(Bahasa).ipynb)
