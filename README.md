@@ -32,3 +32,5 @@ Repository ini disediakan sebagai template yang dapat digunakan kembali. Penggun
 - Google Colab
 - YOLO / Ultralytics
 - Dataset dengan format anotasi YOLO
+
+## Link Acces: https://colab.research.google.com/github/Eshystudio-beep/Custom_All_Version_YOLO_Trainig_Template-Bahasa-.ipynb/main/SmartTrafficLight_YOLOv26.ipynb
