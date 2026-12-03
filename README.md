@@ -1,7 +1,5 @@
 # Custom_All_Version_YOLO_Trainig_Template_Bahasa.ipynb
 
-Proyek deteksi objek menggunakan seluruh versi YOLO untuk pengembangan sistem Smart Traffic Light.
-
 ## Gambaran Umum
 
 Repository ini menyediakan template notebook Google Colab untuk melatih, memvalidasi, dan menguji model deteksi objek YOLOv26s.
